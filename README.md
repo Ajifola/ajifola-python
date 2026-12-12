@@ -44,7 +44,9 @@ ajifola-python/
 ├── age_checker.py         # Age classification
 ├── loops.py               # Python loops
 ├── functions.py           # Python functions
+├── Lekan.py                # Additional Python practice
 └── personal_info_app.py   # Main practical application
+
 
 ## Prerequisites
 
