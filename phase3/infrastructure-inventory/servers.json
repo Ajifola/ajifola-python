@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Database Server",
+        "ip": "192.168.1.25",
+        "status": "Active"
+    },
+    {
+        "name": "Monitoring Server",
+        "ip": "192.168.1.30",
+        "status": "Active"
+    },
+    {
+        "name": "File Server",
+        "ip": "192.168.1.50",
+        "status": "Active"
+    },
+    {
+        "name": "Test Server",
+        "ip": "192.168.1.61",
+        "status": "Offline"
+    }
+]
