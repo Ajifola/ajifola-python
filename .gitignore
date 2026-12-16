@@ -11,3 +11,8 @@ venv/
 
 # VS Code settings
 .vscode/
+# Pytest cache
+.pytest_cache/
+
+# Generated Phase 4 backups
+phase4/ajifola-infrastructure-management/backups/*.json

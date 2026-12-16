@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Ajifola Web Server",
+        "ip_address": "192.168.1.150",
+        "server_type": "Web",
+        "status": "Stopped"
+    },
+    {
+        "name": "Ajifola Database Server",
+        "ip_address": "192.168.1.20",
+        "server_type": "Database",
+        "status": "Stopped"
+    }
+]
